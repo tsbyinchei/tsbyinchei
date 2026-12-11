@@ -108,46 +108,6 @@
 * **Gemini Certified Educator** - Google for Education (12/2025) - ID: `168489619`
 * **Gemini Certified Uni Student** - Google for Education (12/2025) - ID: `168616862`
 
-### 🚀 Featured Projects
-
-* [Dual-MCU IoMT Wearable System](https://github.com/tsbyinchei/IoMT-ECG-FallDetection) [(Live Demo)](https://iomt.tsbyin.dev) - Dual-MCU IoMT wearable system for real-time ECG (250Hz), body temperature & fall detection with low-latency UDP socket and MATLAB signal analysis.
-* [TsByin Exam / Quiz](https://github.com/tsbyinchei/quiz) [(Live Demo)](https://tsbyin.dev/quiz/) - Online quiz platform with login flow, admin dashboard, and real-time result tracking.
-* [TsByin Eat (Live Demo)](https://tsbyin.dev/eat/frontend/index.html) - Smart food picker & interactive map (Tailwind CSS, Leaflet JS, Express, MongoDB).
-* [TsByin DevBox (Live Demo)](https://tsbyin.dev/devbox.html) - Privacy-first client-side developer workspace with 28+ utilities.
-* [TsByin Test (Live Demo)](https://test.tsbyin.dev/) - Online PC hardware diagnostic & testing suite (Keyboard, Mouse, Display, Touch, Sound, Camera, Mic, Network, CPU/GPU stress test). *(Private Repo)*
-* **Homelab: Microservices Self-hosted 24/7** - Synology DSM, Docker Compose, Cloudflare Zero Trust, FastAPI, PostgreSQL.
-* **TsByin Labs** - Experimental playground containing side projects & unreleased technical experiments.
-* **TsByin App** - All-in-One mobile super app (Svelte 5, Capacitor, Cloudflare Workers). *(In Dev / Coming Soon)*
-* [System Administration & Monitor Bot](https://github.com/tsbyinchei/SYSTEM-ADMINISTRATION) - Python, Telegram API, automation.
-* [Hardware Monitor Dashboard](https://github.com/tsbyinchei/Hardware-Monitor-Dashboard) - Realtime CPU/RAM/Temperature monitoring.
-* [Arduino Gas & Smoke Detector](https://github.com/tsbyinchei/Arduino-Gas-Detector) - IoT safety system with realtime alerts.
-* [Lixi 2026 (Live Demo)](https://tsbyinchei.github.io/lixi-2026/) - Interactive Lunar New Year web app.
-* [TsByin BME — Antenna & Transmission Line (Live Demo)](https://tsbyin.dev/bme) - High-frequency RF & microstrip patch antenna calculation engine. *(Private Repo)*
-* **IoT Cloud Data Pipeline & Monitoring** - Telemetry ingestion via MQTT WSS, n8n automated ETL pipeline, InfluxDB & Grafana. *(Private)*
-* **TsByin 2FA — Authenticator Service** - Real-time TOTP service on Cloudflare Edge with WebAuthn/Passkey & centralized verify API. *(Private)*
-* [Stella Tran Portfolio (Live Demo)](https://stellatran.tsbyin.dev/) - Fashion design & wardrobe portfolio with built-in visual lookbook & CMS editor. *(Private Repo)*
-* [Stella Tran Store (Live Demo)](https://stella-tran.tsbyin.dev/) - Personalized online stylist & wardrobe consulting platform (SvelteKit, Tailwind, Firebase, Apps Script). *(Private Repo)*
-* [TsByin Subdomains (Live Demo)](https://sub.tsbyin.io.vn/) [(Docs)](https://doc.sub.tsbyin.io.vn/) [(GitHub)](https://github.com/tsbyinchei/tsbyin-io-vn) - Free subdomain provisioning platform (`*.tsbyin.io.vn`) for developers & homelabers via GitOps, Cloudflare Edge & GitHub Actions.
-
----
-
-### 📂 Các Dự Án Khác / Other Projects
-
-| Tên dự án | Mô tả / Thông tin |
-|---|---|
-| **[quiz](https://github.com/tsbyinchei/quiz)** | Hệ thống thi trắc nghiệm trực tuyến (Online Quiz System) |
-| **[LMS](https://github.com/tsbyinchei/LMS)** | Ứng dụng quản lý học tập (Learning Management System) |
-| **[tsbyin-cv](https://github.com/tsbyinchei/tsbyin-cv)**, **[tsbyin-app](https://github.com/tsbyinchei/tsbyin-app)** | Các dự án Web App và CV cá nhân |
-| **[task](https://github.com/tsbyinchei/task)** | Dự án công cụ quản lý công việc |
-| **[Dual-MCU IoMT](https://github.com/tsbyinchei/IoMT-ECG-FallDetection)** | Hệ thống IoMT theo dõi điện tim ECG (250Hz), thân nhiệt & té ngã (Live: [iomt.tsbyin.dev](https://iomt.tsbyin.dev)) |
-| **[TsByin BME](https://tsbyin.dev/bme)** | Công cụ tính toán ăng-ten vi dải & đường truyền cao tần (Live Demo, Private Repo) |
-| **IoT Cloud Pipeline** | Hạ tầng thu thập cảm biến MQTT WSS, n8n, InfluxDB & Grafana *(Private)* |
-| **TsByin 2FA** | Dịch vụ xác thực 2 bước TOTP trên Cloudflare Edge *(Private)* |
-| **[Stella Tran Portfolio](https://stellatran.tsbyin.dev/)** | Portfolio thiết kế thời trang & Lookbook (Live Demo, Private Repo) |
-| **[Stella Tran Store](https://stella-tran.tsbyin.dev/)** | Nền tảng Stylist Online & tư vấn định hình phong cách (Live Demo, Private Repo) |
-| **[TsByin Subdomains](https://sub.tsbyin.io.vn/)** | Nền tảng cấp phát subdomain miễn phí (*.tsbyin.io.vn) qua GitOps & Cloudflare API ([Docs](https://doc.sub.tsbyin.io.vn/), [GitHub](https://github.com/tsbyinchei/tsbyin-io-vn)) |
-| **[TsByin Test](https://test.tsbyin.dev/)** | Bộ công cụ kiểm tra &amp; chẩn đoán phần cứng máy tính trực tiếp trên trình duyệt (Live Demo, Private Repo) |
-
 ---
 
 ### ⚡ Thống kê hoạt động
